@@ -1,26 +1,25 @@
 # Soft Matte Cat
 
-An animated orange cat drawn with the HTML canvas. One file, no libraries, no build step.
+An animated orange cat drawn with the HTML canvas. No libraries, no build step.
 
 ![Soft Matte Cat](preview.png)
 
-## Moves
+## Two versions
 
-| Button | What the cat does |
-| --- | --- |
-| Auto | Changes between walking and running by itself |
-| Walk, Speeding up, Run | Walks, picks up speed, gallops |
-| Sit, Groom, Tap | Sits, washes itself, taps the floor |
-| Jump | Crouches, wiggles, leaps and lands front paws first |
-| Stretch | Front bow, back-leg stretch, arched back |
-| Meow | Meows |
-| Sleep | Yawns, dozes off and dreams about a fish |
+The page opens on **Classic**. Press the 🐈 button at the top right to switch.
 
-Click or tap the cat to pet it. The Pause button stops the animation, and it starts paused if your device asks for reduced motion.
+- **Classic:** one cat in a frame, with buttons for each move.
+- **Pet:** a cat that follows your pointer or taps, with its bed, bowl, yarn and scratching post. The 🐈 button also holds its settings and tricks.
+
+## Files
+
+- `index.html`: the page, styles and switch
+- `classic.js`: the Classic cat
+- `buddy.js`: the pet cat and its things
 
 ## Run it
 
-Open `index.html` in a web browser.
+Open `index.html` in a web browser. Keep both `.js` files in the same folder.
 
 ## Publish it with GitHub Pages
 
